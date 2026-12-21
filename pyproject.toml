@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insurance-cost"
+version = "1.0.0"
+description = "Predicting individual medical insurance charges with an end-to-end, leakage-safe scikit-learn pipeline."
+readme = "README.md"
+authors = [{ name = "Muhammed Doğan Tatlı" }, { name = "Sudenaz Aytekin" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.6",
+    "scipy>=1.10",
+    "statsmodels>=0.14",
+    "matplotlib>=3.7",
+    "seaborn>=0.13",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "jupyter", "nbformat", "nbconvert", "ipykernel"]
+app = ["streamlit>=1.35"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

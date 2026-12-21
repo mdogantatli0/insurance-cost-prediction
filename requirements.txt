@@ -1,0 +1,13 @@
+# Runtime + notebooks. For development extras see pyproject.toml ([dev], [app]).
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.6      # root_mean_squared_error
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
+seaborn>=0.13
+joblib>=1.3
+jupyter
+streamlit>=1.35        # only for app/streamlit_app.py
+pytest>=8              # only for the test-suite
+-e .
