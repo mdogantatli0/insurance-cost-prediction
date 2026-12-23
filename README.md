@@ -3,7 +3,7 @@
 A machine learning project that predicts individual medical insurance charges from personal
 features such as age, sex, BMI, number of children, smoking status and region.
 
-**Team:** Muhammed Doğan Tatlı (221504027) · Sudenaz Aytekin (221504027)
+**Team:** Muhammed Doğan Tatlı (221504037) · Sudenaz Aytekin (221504027)
 
 ## Project Overview
 
