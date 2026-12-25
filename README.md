@@ -54,7 +54,7 @@ MAPE is high mainly for cheap policies (young non-smokers), where small dollar e
 
 ### Feature Importance
 
-The most important feature is **smoking status**, followed by **BMI** and **age**. Sex, region and number of children have almost no effect.
+The most important features are **`Smoker Obese`** and **smoking status**, followed by **age**. BMI on its own, sex, region and number of children have very little effect.
 
 ![Feature Importance](images/feature_importance.png)
 
@@ -84,7 +84,7 @@ The dataset is small and widely reported to be simulated, so the results are a l
 
 | Muhammed Doğan Tatlı | Sudenaz Aytekin |
 |---|---|
-| Data exploration and visualization | Model training and tuning |
+| Data exploration and visualization | Model training |
 | Data cleaning and feature engineering | Evaluation and feature importance |
 | Preprocessing and train/test split | Saving the model and example predictions |
 | Dataset description in the README | Results and interpretation in the README |
